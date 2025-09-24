@@ -14,3 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi there, I'm Mengyilu001! 👋
+
+Welcome to my GitHub profile!
+
+## 📊 My GitHub Stats
+
+[![Mengyilu001's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mengyilu001&show_icons=true&theme=radical)](https://github.com/Mengyilu001)
+
+## 🔥 My Contribution Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Mengyilu001&theme=radical)](https://git.io/streak-stats)
